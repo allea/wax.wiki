@@ -8,4 +8,4 @@ edit the package (shell script) file to add headers to the wax.framework
 
 https://recordnotfound.com/wax-probablycorey-54813/issues
 
-## no var arg support yet
+* no var arg support yet
